@@ -65,3 +65,12 @@ LICENSE               MIT 开源许可证
 ## 许可证
 
 本仓库的代码、原创题目和原创说明采用 [MIT License](LICENSE)。外部链接中的标准、文档及其他第三方内容遵循其各自权利条款，本仓库未将其全文重新授权。
+
+## 联系 / 加入 AI 群
+
+欢迎交流 AI 工具、Agent、ComfyUI 与自动化实践，分享学习资源。
+
+| 联系作者 | 加入 AI 交流学习群 |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/liudali333/liudali333/main/images/wechat-qr.png" width="160" alt="Daly个人微信二维码"> | <img src="https://raw.githubusercontent.com/liudali333/liudali333/main/images/group-wechat-qr.png" width="160" alt="AI交流学习微信群二维码"> |
+| 添加微信请备注「github」 | 扫码进群；若群二维码失效，可添加作者微信咨询 |
