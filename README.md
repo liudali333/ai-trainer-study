@@ -1,5 +1,7 @@
 # 训练师研习室 · AI Trainer Study
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 面向零基础的三级人工智能训练师备考项目。纯 HTML / CSS / JavaScript，无后端、无付费依赖、无需 API 密钥，支持在线静态部署和离线学习。
 
 [在线体验](https://ai-trainer-study-1026-sprint.eagercod23.chatgpt.site/) · [使用说明](docs/使用说明.md) · [资料来源](docs/资料来源.md) · [验证说明](docs/验证说明.md)
@@ -45,7 +47,7 @@ dist/                 网站源码与内置题库
 scripts/build.cjs     离线版与题库导出脚本
 tests/test.cjs        题库、评分、复习、备份与实操行为验证
 docs/                 使用说明、来源与验证范围
-LICENSE               MIT 开源许可证
+LICENSE               MITNC-1.0 许可证
 ```
 
 ## 数据与隐私
@@ -64,7 +66,7 @@ LICENSE               MIT 开源许可证
 
 ## 许可证
 
-本仓库的代码、原创题目和原创说明采用 [MIT License](LICENSE)。外部链接中的标准、文档及其他第三方内容遵循其各自权利条款，本仓库未将其全文重新授权。
+本仓库的代码、原创题目和原创说明采用 [MITNC-1.0](LICENSE)。外部链接中的标准、文档及其他第三方内容遵循其各自权利条款，本仓库未将其全文重新授权。
 
 ## 联系 / 加入 AI 群
 
