@@ -1,6 +1,6 @@
 # 训练师研习室 · AI Trainer Study
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 面向零基础的三级人工智能训练师备考项目。纯 HTML / CSS / JavaScript，无后端、无付费依赖、无需 API 密钥，支持在线静态部署和离线学习。
 
